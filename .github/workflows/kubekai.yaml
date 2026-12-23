@@ -4,11 +4,12 @@ on:
   workflow_dispatch:
   pull_request:
   schedule:
-    - cron: '*\1 * * * *'
+    - cron: '1 * * * *'
 
 jobs:
   test3:
     runs-on: ubuntu-latest
     steps:
     - run: echo "Hi...."
-    - run: echo "event name: ${{ github.event_name }}"  
+    - run: |
+      echo "event name: ${{ github.event_name }}"  
