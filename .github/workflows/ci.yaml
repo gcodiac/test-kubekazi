@@ -1,0 +1,15 @@
+name: ci
+on: 
+  push:
+  workflow_dispatch:
+
+jobs: 
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "Bismillah"
+
+  test2:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "Kubekazi tests ..."
