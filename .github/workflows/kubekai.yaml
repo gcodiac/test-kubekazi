@@ -10,4 +10,5 @@ jobs:
   test3:
     runs-on: ubuntu-latest
     steps:
-      - run: echo "event name: ${{ github.event_name }}"  
+    - run: echo "Hi...."
+    - run: echo "event name: ${{ github.event_name }}"  
