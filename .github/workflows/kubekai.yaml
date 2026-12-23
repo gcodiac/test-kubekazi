@@ -1,0 +1,13 @@
+name: kubekazi
+on: 
+  push:
+  workflow_dispatch:
+  pull_request:
+  schedule:
+    - cron: '*\1 * * * *'
+
+jobs:
+  test3:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "event name: ${{ github.event_name}}"  
