@@ -1,10 +1,12 @@
 name: kubekazi
 on: 
   push:
+    branches:
+      - test
   workflow_dispatch:
   pull_request:
   schedule:
-    - cron: '* * * * *'
+    - cron: '*/5 * * * *'
 
 jobs:
   test3:
